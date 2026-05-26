@@ -1,0 +1,16 @@
+{
+  "name": "thumbnail-qa",
+  "version": "1.0.0",
+  "description": "Thumbnail image QA: detect poorly cropped images, compute optimal object-position values, and auto-fix with before/after evidence.",
+  "author": {
+    "name": "Kai Cianflone",
+    "email": "kaicianflone@gmail.com",
+    "url": "https://github.com/kaicianflone"
+  },
+  "homepage": "https://github.com/kaicianflone/thumbnail-qa-skill",
+  "repository": "https://github.com/kaicianflone/thumbnail-qa-skill",
+  "license": "MIT",
+  "keywords": ["thumbnail", "image", "qa", "object-position", "css", "cropping", "next.js", "responsive"],
+  "skills": ["./"],
+  "hooks": {}
+}

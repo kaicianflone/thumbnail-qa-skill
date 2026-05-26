@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "thumbnail-qa-skill",
+  "description": "Detect poorly cropped images, compute optimal object-position values, and auto-fix with before/after screenshot evidence.",
+  "owner": {
+    "name": "Kai Cianflone",
+    "url": "https://github.com/kaicianflone"
+  },
+  "plugins": [
+    {
+      "name": "thumbnail-qa",
+      "description": "Detect poorly cropped images, compute optimal object-position values, and auto-fix with before/after screenshot evidence.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kai Cianflone",
+        "url": "https://github.com/kaicianflone"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/kaicianflone/thumbnail-qa-skill"
+    }
+  ]
+}

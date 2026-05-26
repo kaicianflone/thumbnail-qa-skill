@@ -1,0 +1,4 @@
+# Exclude dev artifacts from ClawHub bundle
+.gstack/
+*.log
+*.jsonl
